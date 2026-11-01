@@ -1,0 +1,114 @@
+/* Landing-page styles are isolated from the support and privacy pages. */
+.download-page { background-attachment: scroll; }
+.download-page .wrap { max-width: 1040px; }
+
+.download-page .wordmark { display: inline-block; text-decoration: none; }
+
+.download-page a:focus-visible {
+  outline: 3px solid #14653a;
+  outline-offset: 5px;
+}
+
+.download-page .brand a:focus-visible,
+.download-page footer a:focus-visible { outline-color: var(--paper); }
+
+.download-page .skip-link {
+  position: absolute;
+  top: 8px;
+  left: 16px;
+  padding: 8px 16px;
+  background: var(--paper);
+  border-radius: 8px;
+  transform: translateY(-150%);
+  z-index: 1;
+}
+
+.download-page .skip-link:focus { transform: translateY(0); }
+
+.download-page .eyebrow { color: #786026; }
+
+.download-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+  padding: 40px;
+}
+
+.app-identity { display: flex; align-items: center; gap: 16px; }
+.app-icon, .closing-icon { border-radius: 22%; }
+.app-icon { flex-shrink: 0; }
+.app-identity .app-name { margin: 0; font-size: 24px; font-weight: 800; }
+.app-identity .eyebrow { margin: 2px 0 0; }
+
+.download-hero h1 {
+  margin-top: 24px;
+  font-size: clamp(36px, 4.6vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -0.035em;
+}
+
+.hero-description { font-size: 19px; margin: 22px 0 14px; }
+.hero-reassurance { color: var(--muted); }
+.download-action { margin: 24px 0 20px; }
+.store-badge { display: inline-block; margin: 15px 0; vertical-align: top; }
+.store-badge img { display: block; }
+.download-details { color: var(--muted); font-size: 13px; margin: 0; }
+.learn-link { text-underline-offset: 4px; }
+
+.game-preview { margin: 0; width: 100%; max-width: 280px; justify-self: center; }
+.game-preview img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: 0 12px 28px rgba(9, 58, 31, 0.2);
+}
+.game-preview figcaption { color: var(--muted); font-size: 12px; margin-top: 12px; text-align: center; }
+
+.download-page section { scroll-margin-top: 24px; }
+.download-page section h2 { margin-top: 0; border: 0; padding: 0; font-size: 27px; line-height: 1.3; }
+.how-to-play, .play-options { padding: 32px 40px; }
+.play-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  margin: 24px 0 0;
+  padding-left: 22px;
+}
+.play-steps li { padding-left: 4px; }
+.play-steps li::marker { font-weight: 800; color: var(--wood-dark); }
+.play-steps h3 { margin: 0 0 8px; }
+.play-steps p { margin: 0; color: var(--muted); }
+
+.play-options {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 40px;
+  align-items: center;
+}
+.premium-details { font-size: 14px; color: var(--muted); margin-bottom: 0; }
+.closing-action { text-align: center; }
+.closing-action h3 { margin: 12px 0 16px; }
+.closing-action .btn { margin-bottom: 16px; }
+.download-page footer nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 24px; }
+.download-page footer nav a { padding: 10px 0; }
+.download-page footer p { font-size: 14px; }
+.download-page footer .apple-attribution { font-size: 12px; }
+
+@media (max-width: 760px) {
+  .download-hero { grid-template-columns: 1fr; gap: 32px; padding: 28px; }
+  .game-preview { max-width: 260px; }
+  .how-to-play, .play-options { padding: 28px; }
+  .play-steps { grid-template-columns: 1fr; gap: 24px; }
+  .play-options { grid-template-columns: 1fr; gap: 28px; }
+  .closing-action { border-top: 1px solid var(--line); padding-top: 28px; }
+  .closing-action .download-details { max-width: 280px; margin: 0 auto; }
+}
+
+@media (max-width: 380px) {
+  .download-hero, .how-to-play, .play-options { padding: 22px 18px; }
+  .download-hero h1 { font-size: 34px; }
+  .app-identity { gap: 12px; }
+  .app-identity .eyebrow { font-size: 11px; }
+}

@@ -1,10 +1,45 @@
 # Woodle Support
 
-The support and privacy site for **Woodle**, a word ladder puzzle game for iOS —
+The download, support, and privacy site for **Woodle**, a word ladder puzzle game for iOS —
 change one letter at a time to reach the target word.
 
 - Privacy Policy: https://johnpreed.github.io/woodle-support/privacy.html
 - Support & FAQ: https://johnpreed.github.io/woodle-support/support.html
+- Download: https://johnpreed.github.io/woodle-support/download.html
+
+## Download landing page
+
+`download.html` is a mobile-friendly campaign destination with a direct link to
+Woodle's App Store listing (`https://apps.apple.com/app/id6779087533`). Once these
+files are published through GitHub Pages, the landing-page URL is:
+
+```text
+https://johnpreed.github.io/woodle-support/download.html
+```
+
+The page uses plain HTML and CSS, with no JavaScript, cookies, analytics, redirects,
+or external asset requests. Campaign query parameters do not change the page or
+the App Store destination. No Google Ads conversion tracking is configured; an
+outbound App Store click is not proof of an install.
+
+Keep the App Store ID in both download links and the Smart App Banner metadata
+in sync if the listing changes. The canonical and Open Graph URLs must also be
+updated if the site moves. The homepage links to the download page; the existing
+support, privacy, and app-ads.txt URLs are unchanged.
+
+The assets in `assets/` are hosted locally:
+
+- `woodle-icon.png`: resized from the app's icon.
+- `woodle-gameplay.jpg`: resized from `Media/Woodle-gameplay-poster-15s.jpg` in
+  the game repository.
+- `download-on-the-app-store.svg`: Apple's official, unmodified English badge
+  from https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg.
+  Follow Apple's [marketing guidelines](https://developer.apple.com/app-store/marketing/guidelines/)
+  when changing its presentation.
+
+No build step is required. To preview from this directory, run
+`python3 -m http.server 8000 --bind 127.0.0.1` and open
+`http://127.0.0.1:8000/download.html`.
 
 ## AdMob app-ads.txt
 
